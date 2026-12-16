@@ -1,0 +1,23 @@
+
+.navbar {
+  display: flex; flex-wrap: wrap; gap: 15px;
+  justify-content: space-between; align-items: center;
+  padding: 18px 6%; background: #1f1e1c;
+}
+.logo { 
+    color: #ff8660;
+     font-size: 1.4rem;
+ }
+.navbar ul { 
+    display: flex;
+     flex-wrap: wrap; 
+     gap: 40px;
+      font-size: .85rem; }
+
+.navbar li a:hover {
+     color: #ff8660;
+     }
+ 
+@media (max-width: 600px) {
+  .navbar ul { gap: 18px; }
+}

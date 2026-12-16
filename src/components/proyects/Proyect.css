@@ -1,0 +1,56 @@
+
+.proyectos {
+     padding: 30px 20px; 
+    }
+
+.proyectos h2 { 
+    color: #f26b43;
+ }
+
+.carrusel { display: flex;
+     justify-content: center;
+      align-items: center;
+       gap: 20px; 
+    }
+
+.flecha { color: #ffe27a;
+     font-size: 3.5rem;
+     }
+
+.card { 
+    width: 270px;
+     background: #2a2927; 
+     border-radius: 14px;
+      overflow: hidden;
+     } 
+
+.portada { height: 160px;
+     display: flex; 
+     justify-content: center;
+      align-items: flex-end; 
+      gap: 6px; 
+      padding-bottom: 20px; }
+
+.portada.html {
+     background:#ee6d45; 
+    }
+.portada.css { 
+    background: #1b7ac6;
+ }
+
+.info {
+     display: flex; 
+     justify-content: space-between;
+      align-items: center;
+       padding: 12px 16px; }
+
+.info small { 
+    display: block;
+     font-size: .6rem;
+      color: #bbb;
+     }
+ 
+@media (max-width: 700px) {
+  .carrusel { flex-direction: column; }
+  .flecha { display: none; }
+}
