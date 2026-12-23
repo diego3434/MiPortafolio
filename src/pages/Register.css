@@ -1,0 +1,70 @@
+.registro-pagina {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #161513;
+}
+.registro-tarjeta {
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  background: #1f1e1c;
+  border-radius: 20px;
+  border-top: 4px solid #b255e8;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.registro-icono {
+  color: #b255e8;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.registro-tarjeta h1 {
+  font-size: 2rem;
+  margin: 10px 0 15px;
+}
+.registro-tarjeta label {
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+.registro-tarjeta input {
+  background: #161513;
+  border: 1px solid #3a3937;
+  border-radius: 10px;
+  padding: 13px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+.registro-tarjeta input:focus {
+  outline: none;
+  border-color: #b255e8;
+}
+.registro-btn {
+  padding: 13px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.registro-btn-lleno {
+  background: #b255e8;
+  border: 2px solid #b255e8;
+  color: #fff;
+  margin-top: 18px;
+}
+.registro-btn-borde {
+  background: transparent;
+  border: 2px solid #b255e8;
+  color: #b255e8;
+}
+.registro-texto {
+  text-align: center;
+  margin-top: 10px;
+}
+.registro-texto a {
+  color: #b255e8;
+}
